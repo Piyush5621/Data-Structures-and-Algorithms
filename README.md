@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1051-height-checker](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/1051-height-checker) |
 | [1140-stone-game-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1140-stone-game-ii/) | Medium |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1160-find-words-that-can-be-formed-by-characters/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1254-number-of-closed-islands/) | Medium |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1048-longest-string-chain](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1048-longest-string-chain/) | Medium |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/1189-maximum-number-of-balloons) |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1357-apply-discount-every-n-orders/) | Medium |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1154-day-of-the-year](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1154-day-of-the-year/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/1189-maximum-number-of-balloons) |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1208-get-equal-substrings-within-budget/) | Medium |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
@@ -408,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0752-open-the-lock](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/0752-open-the-lock) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0909-snakes-and-ladders](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0909-snakes-and-ladders/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1267-count-servers-that-communicate/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1302-deepest-leaves-sum/) | Medium |
@@ -609,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0977-squares-of-a-sorted-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1048-longest-string-chain](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1048-longest-string-chain/) | Medium |
 | [1051-height-checker](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/1051-height-checker) |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/1340-jump-game-v) |
@@ -807,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0872-leaf-similar-trees](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1267-count-servers-that-communicate/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1302-deepest-leaves-sum/) | Medium |
@@ -1227,6 +1233,7 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1267-count-servers-that-communicate/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
