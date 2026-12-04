@@ -387,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3813-vowel-consonant-score](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3813-vowel-consonant-score/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3884-first-matching-character-from-both-ends/) | Easy |
 | [3921-score-validator](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3921-score-validator/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Breadth-First Search
@@ -1037,6 +1038,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3884-first-matching-character-from-both-ends/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
