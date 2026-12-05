@@ -1,20 +1,15 @@
 class Solution {
     public String resultingString(String s) {
-        Stack<Character>  st = new Stack<>();
+        StringBuilder ans = new StringBuilder();
 
         for( int i =0; i< s.length(); i++ ){
             char ch = s.charAt(i);
-            if( !st.isEmpty() && checkAdj(ch ,st.peek())){
-                st.pop();
+            if( ans.length() > 0 && checkAdj(ch ,ans.charAt(ans.length()-1))){
+                ans.setLength(ans.length()-1);
             }
-            else st.push(ch);
+            else ans.append(ch);
         }
-        StringBuilder ans = new StringBuilder();
 
-        while(!st.isEmpty()){
-            ans.append(st.pop());
-        }
-        ans.reverse();
         return ans.toString();
     }
 
