@@ -20,7 +20,6 @@ class Solution {
             }
             else return -1;
         }
-        System.out.println(str.toString());
         return ans;
 
     }
