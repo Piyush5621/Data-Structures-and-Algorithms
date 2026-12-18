@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -593,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3620-network-recovery-pathways](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3693-climbing-stairs-ii/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Sorting
