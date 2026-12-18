@@ -31,8 +31,6 @@ class Solution {
             else{
                 ans = Math.max(ans, L[i-1] + 1);
                 ans = Math.max(ans , R[i+1]+1);
-
-
                 if( nums[i-1] <= nums[i+1]){
                     ans = Math.max( ans, L[i-1] + 1 + R[i+1]);
                 }
