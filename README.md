@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2100-find-good-days-to-rob-the-bank/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2104-sum-of-subarray-ranges/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2126-destroying-asteroids](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2126-destroying-asteroids/) | Medium |
@@ -1103,6 +1104,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1544-make-the-string-great](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1544-make-the-string-great/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -1173,6 +1175,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0901-online-stock-span](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2104-sum-of-subarray-ranges/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
