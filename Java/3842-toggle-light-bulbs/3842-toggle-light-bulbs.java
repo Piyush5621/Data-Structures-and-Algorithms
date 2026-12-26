@@ -3,15 +3,11 @@ class Solution {
         boolean Off[] = new boolean[101];
 
         for( int x : bulbs){
-            if(Off[x] == true ) Off[x] = false;
-            else Off[x] = true; 
+            Off[x] = !Off[x];
         }
-        HashSet<Integer> set = new HashSet<>();
-        for( int x : bulbs ){
-            if( Off[x] ) set.add(x);
-        }
-        List<Integer> ans = new ArrayList<>(set);
-        Collections.sort(ans);
+       
+        List<Integer> ans = new ArrayList<>();
+        for( int i = 0; i <= 100; i++ ) if( Off[i] ) ans.add(i);
         return ans;
     }
 }
