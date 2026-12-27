@@ -401,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3894-traffic-signal-color/) | Easy |
 | [3921-score-validator](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3921-score-validator/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Breadth-First Search
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3838-weighted-word-mapping](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3894-traffic-signal-color/) | Easy |
 | [3921-score-validator](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3921-score-validator/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Counting
@@ -958,6 +960,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3871-count-commas-in-range-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
