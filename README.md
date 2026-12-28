@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3904-smallest-stable-index-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3917-count-indices-with-opposite-parity](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3917-count-indices-with-opposite-parity/) | Easy |
 | [3921-score-validator](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3921-score-validator/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -725,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
