@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2022-convert-1d-array-into-2d-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2032-two-out-of-three](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2032-two-out-of-three/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1897-redistribute-characters-to-make-all-strings-equal/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [2032-two-out-of-three](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2032-two-out-of-three/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2000-reverse-prefix-of-word](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2264-largest-3-same-digit-number-in-string/) | Easy |
@@ -553,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1684-count-the-number-of-consistent-strings](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1897-redistribute-characters-to-make-all-strings-equal/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/master/2833-furthest-point-from-origin) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
