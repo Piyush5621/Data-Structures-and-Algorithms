@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1684-count-the-number-of-consistent-strings](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1695-maximum-erasure-value](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1796-second-largest-digit-in-a-string/) | Easy |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1897-redistribute-characters-to-make-all-strings-equal/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [2032-two-out-of-three](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/2032-two-out-of-three/) | Easy |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1678-goal-parser-interpretation](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1871-jump-game-vii](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/1871-jump-game-vii/) | Medium |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Piyush5621/Data-Structures-and-Algorithms/tree/main/Java/1897-redistribute-characters-to-make-all-strings-equal/) | Easy |
